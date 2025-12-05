@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - KASIR</title>
+    <link rel="stylesheet" href="sty.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="foto.jpeg" alt="Logo" class="logo" style="max-width: 50px;">
+                <h1>KASIR Dashboard</h1>
+            </div>
+            <div class="header-right">
+                <span id="greeting" class="greeting">Selamat datang</span>
+                <button id="logoutBtn" class="btn-secondary">Keluar</button>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="dashboard-nav">
+            <ul>
+                <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+                <li><a href="stok.html" class="nav-link">Manajemen Stok</a></li>
+                <li><a href="tracking.html" class="nav-link">Tracking Transaksi</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Laporan</a>
+                    <div class="dropdown-content">
+                        <a href="laporan-harian.html">Laporan Harian</a>
+                        <a href="laporan-bulanan.html">Laporan Bulanan</a>
+                        <a href="laporan-tahunan.html">Laporan Tahunan</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <div class="dashboard-cards">
+                <div class="card">
+                    <div class="card-icon">📦</div>
+                    <h3>Manajemen Stok</h3>
+                    <p>Kelola inventori produk, tambah stok baru, dan pantau ketersediaan barang</p>
+                    <a href="stok.html" class="btn-primary">Kelola Stok</a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">🚚</div>
+                    <h3>Tracking Transaksi</h3>
+                    <p>Lacak status pengiriman dan transaksi berdasarkan nomor DO</p>
+                    <a href="tracking.html" class="btn-primary">Lacak Transaksi</a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">💰</div>
+                    <h3>Penjualan Hari Ini</h3>
+                    <p>Rp 2.450.000</p>
+                    <small style="color: #48bb78;">↗ +12% dari kemarin</small>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">📊</div>
+                    <h3>Total Transaksi</h3>
+                    <p>47 transaksi</p>
+                    <small style="color: #667eea;">Hari ini</small>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">⚠️</div>
+                    <h3>Stok Menipis</h3>
+                    <p>3 produk perlu restok</p>
+                    <a href="stok.html" class="btn-primary">Lihat Detail</a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">📈</div>
+                    <h3>Laporan</h3>
+                    <p>Lihat laporan penjualan dan analisis bisnis</p>
+                    <button class="btn-primary">Lihat Laporan</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="d.js"></script>
+    <script src="sc.js"></script>
+</body>
+</html>

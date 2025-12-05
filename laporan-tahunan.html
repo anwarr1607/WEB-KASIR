@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Tahunan - KASIR</title>
+    <link rel="stylesheet" href="sty.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="foto.jpeg" alt="Logo" class="logo" style="max-width: 50px;">
+                <h1>Laporan Tahunan</h1>
+            </div>
+            <div class="header-right">
+                <span id="greeting" class="greeting">Selamat datang</span>
+                <button id="logoutBtn" class="btn-secondary">Keluar</button>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="dashboard-nav">
+            <ul>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="stok.html" class="nav-link">Manajemen Stok</a></li>
+                <li><a href="tracking.html" class="nav-link">Tracking Transaksi</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link active">Laporan</a>
+                    <div class="dropdown-content">
+                        <a href="laporan-harian.html">Laporan Harian</a>
+                        <a href="laporan-bulanan.html">Laporan Bulanan</a>
+                        <a href="laporan-tahunan.html">Laporan Tahunan</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="tracking-main">
+            <h2 style="margin-bottom: 2rem; color: #2c3e50;">📅 Laporan Penjualan Tahunan</h2>
+            
+
+
+            <!-- Summary Cards -->
+            <div class="dashboard-cards" style="margin-bottom: 2rem;">
+                <div class="card">
+                    <h3>Total Penjualan</h3>
+                    <p id="totalPenjualanTahunan" style="font-size: 1.5rem; font-weight: bold; color: #28a745;">Rp 0</p>
+                    <small style="color: #28a745;">Semua tahun</small>
+                </div>
+                <div class="card">
+                    <h3>Total Transaksi</h3>
+                    <p id="jumlahTransaksiTahunan" style="font-size: 1.5rem; font-weight: bold; color: #007bff;">0 transaksi</p>
+                    <small style="color: #6c757d;">Semua tahun</small>
+                </div>
+                <div class="card">
+                    <h3>Produk Terjual</h3>
+                    <p id="produkTerjualTahunan" style="font-size: 1.5rem; font-weight: bold; color: #ffc107;">0 item</p>
+                    <small style="color: #6c757d;">Total item</small>
+                </div>
+                <div class="card">
+                    <h3>Rata-rata/Transaksi</h3>
+                    <p id="rataRataTransaksi" style="font-size: 1.5rem; font-weight: bold; color: #17a2b8;">Rp 0</p>
+                    <small style="color: #6c757d;">Per transaksi</small>
+                </div>
+            </div>
+
+            <!-- Tabel Tahunan -->
+            <h3 style="margin-bottom: 1rem; color: #2c3e50;">📊 Ringkasan per Tahun</h3>
+            <table class="stock-table" style="margin-bottom: 2rem;">
+                <thead>
+                    <tr>
+                        <th>Tahun</th>
+                        <th>Transaksi</th>
+                        <th>Item Terjual</th>
+                        <th>Total Penjualan</th>
+                        <th>Rata-rata/Bulan</th>
+                    </tr>
+                </thead>
+                <tbody id="laporanTahunanTableBody">
+                    <!-- Data akan diisi oleh JavaScript -->
+                </tbody>
+            </table>
+
+
+
+            <!-- Perbandingan Tahun -->
+            <h3 style="margin-bottom: 1rem; color: #2c3e50;">📈 Perbandingan 3 Tahun Terakhir</h3>
+            <table class="stock-table" style="margin-bottom: 2rem;">
+                <thead>
+                    <tr>
+                        <th>Tahun</th>
+                        <th>Total Penjualan</th>
+                        <th>Total Transaksi</th>
+                        <th>Rata-rata/Bulan</th>
+                        <th>Pertumbuhan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>2023</strong></td>
+                        <td>Rp 882.000.000</td>
+                        <td>16.920</td>
+                        <td>Rp 73.500.000</td>
+                        <td style="color: #28a745;"><strong>+25%</strong></td>
+                    </tr>
+                    <tr>
+                        <td>2022</td>
+                        <td>Rp 705.600.000</td>
+                        <td>14.112</td>
+                        <td>Rp 58.800.000</td>
+                        <td style="color: #28a745;">+15%</td>
+                    </tr>
+                    <tr>
+                        <td>2021</td>
+                        <td>Rp 613.440.000</td>
+                        <td>12.269</td>
+                        <td>Rp 51.120.000</td>
+                        <td style="color: #6c757d;">-</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Kategori Produk -->
+            <h3 style="margin-bottom: 1rem; color: #2c3e50;">🏷️ Penjualan per Kategori 2023</h3>
+            <table class="stock-table">
+                <thead>
+                    <tr>
+                        <th>Kategori</th>
+                        <th>Total Penjualan</th>
+                        <th>Persentase</th>
+                        <th>Pertumbuhan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>🚬 Rokok</td>
+                        <td>Rp 705.600.000</td>
+                        <td>80%</td>
+                        <td style="color: #28a745;">+22%</td>
+                    </tr>
+                    <tr>
+                        <td>🥤 Minuman</td>
+                        <td>Rp 88.200.000</td>
+                        <td>10%</td>
+                        <td style="color: #28a745;">+35%</td>
+                    </tr>
+                    <tr>
+                        <td>🍜 Makanan</td>
+                        <td>Rp 70.560.000</td>
+                        <td>8%</td>
+                        <td style="color: #28a745;">+28%</td>
+                    </tr>
+                    <tr>
+                        <td>🛍️ Lainnya</td>
+                        <td>Rp 17.640.000</td>
+                        <td>2%</td>
+                        <td style="color: #ffc107;">+5%</td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+        </main>
+    </div>
+
+    <script src="d.js"></script>
+    <script src="sc.js"></script>
+</body>
+</html>

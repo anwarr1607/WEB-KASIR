@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Bulanan - KASIR</title>
+    <link rel="stylesheet" href="sty.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="foto.jpeg" alt="Logo" class="logo" style="max-width: 50px;">
+                <h1>Laporan Bulanan</h1>
+            </div>
+            <div class="header-right">
+                <span id="greeting" class="greeting">Selamat datang</span>
+                <button id="logoutBtn" class="btn-secondary">Keluar</button>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="dashboard-nav">
+            <ul>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="stok.html" class="nav-link">Manajemen Stok</a></li>
+                <li><a href="tracking.html" class="nav-link">Tracking Transaksi</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link active">Laporan</a>
+                    <div class="dropdown-content">
+                        <a href="laporan-harian.html">Laporan Harian</a>
+                        <a href="laporan-bulanan.html">Laporan Bulanan</a>
+                        <a href="laporan-tahunan.html">Laporan Tahunan</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="tracking-main">
+            <h2 style="margin-bottom: 2rem; color: #2c3e50;">📈 Laporan Penjualan Bulanan</h2>
+            
+
+
+            <!-- Summary Cards -->
+            <div class="dashboard-cards" style="margin-bottom: 2rem;">
+                <div class="card">
+                    <h3>Total Penjualan Bulan Ini</h3>
+                    <p id="totalPenjualanBulanan" style="font-size: 1.5rem; font-weight: bold; color: #28a745;">Rp 0</p>
+                    <small style="color: #28a745;">↗ Bulan ini</small>
+                </div>
+                <div class="card">
+                    <h3>Jumlah Transaksi</h3>
+                    <p id="jumlahTransaksiBulanan" style="font-size: 1.5rem; font-weight: bold; color: #007bff;">0 transaksi</p>
+                    <small style="color: #6c757d;">Bulan ini</small>
+                </div>
+                <div class="card">
+                    <h3>Produk Terjual</h3>
+                    <p id="produkTerjualBulanan" style="font-size: 1.5rem; font-weight: bold; color: #ffc107;">0 item</p>
+                    <small style="color: #6c757d;">Total item</small>
+                </div>
+            </div>
+
+            <!-- Tabel Harian -->
+            <h3 style="margin-bottom: 1rem; color: #2c3e50;">📊 Ringkasan Harian</h3>
+            <table class="stock-table">
+                <thead>
+                    <tr>
+                        <th>Tanggal</th>
+                        <th>Transaksi</th>
+                        <th>Item Terjual</th>
+                        <th>Total Penjualan</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="laporanBulananTableBody">
+                    <!-- Data akan diisi oleh JavaScript -->
+                </tbody>
+            </table>
+
+
+
+
+
+
+        </main>
+    </div>
+
+    <script src="d.js"></script>
+    <script src="laporan.js"></script>
+    <script src="sc.js"></script>
+</body>
+</html>
